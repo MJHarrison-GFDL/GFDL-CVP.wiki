@@ -4,8 +4,7 @@
 
 # Create a remote address to the original repository from your checked-out repo
 
-`git remote add wfcooke git@github.com:wfcooke/GFDL-CVP.git`
-`git remote -v`
+`cd GFDL-CVP; git remote add wfcooke git@github.com:wfcooke/GFDL-CVP.git;git remote -v)`
 
 > origin	git@github.com:MJHarrison-GFDL/GFDL-CVP.git (fetch)
 > origin	git@github.com:MJHarrison-GFDL/GFDL-CVP.git (push)
